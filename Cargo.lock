@@ -743,6 +743,41 @@ dependencies = [
 ]
 
 [[package]]
+name = "aoc-2026-5"
+version = "0.1.0"
+dependencies = [
+ "adventage 0.4.0",
+]
+
+[[package]]
+name = "aoc-2026-6"
+version = "0.1.0"
+dependencies = [
+ "adventage 0.4.0",
+]
+
+[[package]]
+name = "aoc-2026-7"
+version = "0.1.0"
+dependencies = [
+ "adventage 0.4.0",
+]
+
+[[package]]
+name = "aoc-2026-8"
+version = "0.1.0"
+dependencies = [
+ "adventage 0.4.0",
+]
+
+[[package]]
+name = "aoc-2026-9"
+version = "0.1.0"
+dependencies = [
+ "adventage 0.4.0",
+]
+
+[[package]]
 name = "atomic-waker"
 version = "1.1.2"
 source = "registry+https://github.com/rust-lang/crates.io-index"
